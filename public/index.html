@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitHub Profile Stats API</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Segoe UI", Ubuntu, "Helvetica Neue", Arial, sans-serif;
+        background: #0d1117;
+        color: #ffffff;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 60px 20px;
+      }
+      h1 {
+        font-size: 2rem;
+        margin-bottom: 8px;
+      }
+      .subtitle {
+        color: #8b949e;
+        margin-bottom: 40px;
+        font-size: 1.1rem;
+      }
+      .endpoints {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        max-width: 600px;
+        width: 100%;
+      }
+      .endpoint {
+        background: #161b22;
+        border: 1px solid #30363d;
+        border-radius: 12px;
+        padding: 20px 24px;
+        text-decoration: none;
+        color: #ffffff;
+        transition: border-color 0.2s;
+      }
+      .endpoint:hover {
+        border-color: #58a6ff;
+      }
+      .endpoint code {
+        color: #58a6ff;
+        font-size: 0.95rem;
+      }
+      .endpoint p {
+        color: #8b949e;
+        margin-top: 6px;
+        font-size: 0.9rem;
+      }
+      .footer {
+        margin-top: 60px;
+        color: #484f58;
+        font-size: 0.85rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>📊 GitHub Profile Stats</h1>
+    <p class="subtitle">Beautiful SVG cards for your GitHub profile README</p>
+
+    <div class="endpoints">
+      <a class="endpoint" href="/api/stats?username=dev-amanydv">
+        <code>GET /api/stats?username=dev-amanydv</code>
+        <p>Commits, PRs, Issues, Stars, Repos</p>
+      </a>
+      <a class="endpoint" href="/api/languages?username=dev-amanydv">
+        <code>GET /api/languages?username=dev-amanydv</code>
+        <p>Top languages with color-coded progress bar</p>
+      </a>
+      <a class="endpoint" href="/api/contributions?username=dev-amanydv">
+        <code>GET /api/contributions?username=dev-amanydv</code>
+        <p>Contribution count with weekly activity sparkline</p>
+      </a>
+      <a class="endpoint" href="/api/prs?username=dev-amanydv">
+        <code>GET /api/prs?username=dev-amanydv</code>
+        <p>PR breakdown with donut chart (merged/open/closed)</p>
+      </a>
+    </div>
+
+    <p class="footer">
+      Add <code>?username=YOUR_USERNAME</code> to try with any GitHub user
+    </p>
+  </body>
+</html>

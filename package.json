@@ -1,0 +1,23 @@
+{
+  "name": "github-profile-stats",
+  "version": "1.0.0",
+  "description": "Production-grade GitHub statistics service that generates beautiful SVG cards for GitHub profile READMEs",
+  "main": "api/stats.ts",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@octokit/graphql": "^7.0.2",
+    "@vercel/node": "^3.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "vercel": "^50.27.1",
+    "@types/node": "^20.11.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
